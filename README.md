@@ -2,7 +2,7 @@
 
 Firmware for the drive system of a remote-controlled **fuel transporter robot**, built for *The Harvest* competition in ME 4683 (Mechatronics Applications) at the University of New Brunswick, Fall 2024. The robot **placed 2nd out of 8 teams**.
 
-The transporter's job was to pick up an empty fuel container with a claw on a servo arm, fill it with fuel cells drawn in by a vacuum intake, and deliver it back to base. This repository contains the firmware that drives the robot: it reads a FlySky RC transmitter and turns the right joystick into speed and direction for the two drive motors.
+The designed transporter's job was to pick up an empty fuel container with a claw on a servo arm, fill it with fuel cells drawn in by a vacuum intake, and deliver it back to base. This repository contains the firmware that drives the robot: it reads a FlySky RC transmitter and turns the right joystick into speed and direction for the two drive motors, along with the knobs to activate the servo arm, and the vacuum intake
 
 ## How it works
 
