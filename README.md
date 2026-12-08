@@ -33,7 +33,6 @@ FlySky transmitter ──RF──▶ receiver ──iBUS (UART2)──▶ dsPIC3
 
 ## Hardware
 
-<div align="center">
 
 | Part | Role |
 |---|---|
@@ -41,10 +40,9 @@ FlySky transmitter ──RF──▶ receiver ──iBUS (UART2)──▶ dsPIC3
 | FlySky transmitter + iBUS receiver | Operator input |
 | Two H-bridge motor drivers | Left and right drive motors |
 
-</div>
 
 
-<div align="center">
+
 
 | Pin | Function |
 |---|---|
@@ -55,7 +53,6 @@ FlySky transmitter ──RF──▶ receiver ──iBUS (UART2)──▶ dsPIC3
 | UART2 RX | iBUS from receiver |
 | UART1 | `printf` debug output (stick magnitude and angle) |
 
-</div>
 
 
 ## Repository layout
