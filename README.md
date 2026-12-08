@@ -80,5 +80,5 @@ FuelTransporter.X/             MPLAB X project
 ## Credits
 
 - **Sudhish Poojary**: drive firmware (`MotorMath`, `MotorControl`, `Main`) and peripheral pin configuration
-- **Derek Clement**:   designed and built the vacuum-based intake system, the chassis, and the other 3D-printed parts.
+- **Derek Clement**:   designed and built the vacuum-based intake system, the chassis, and necessary parts for the transporter.
 - The peripheral drivers (UART, timers, CCP/PWM, ADC, iBUS and device configuration) come from the ME 4683 course library. Their original authors are credited in each file's header.
