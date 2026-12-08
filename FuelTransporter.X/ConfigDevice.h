@@ -9,6 +9,8 @@
  * Author		Date      	Comments on this revision
  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
  * Y. Losier            23/09/14        First release of source file
+ * S. Poojary           18/11/24        Proximity sensor, impeller pin,
+ *                                      switch and servo constants
  *
  * ADDITIONAL NOTES:
  *
@@ -41,6 +43,9 @@ extern "C" {
 #define SYS_FREQ        8000000L
 #define FCY             SYS_FREQ/2
 
+//Proximity Sensor Init
+#define DIGITAL_SENS _RB2
+
 #define CURIOSITY_LED0_PIN _LATD10
 
 #define _NULL 0
@@ -51,6 +56,23 @@ extern "C" {
 #define DIGITAL_OUTPUT 0
 #define DIGITAL_HIGH   1
 #define DIGITAL_LOW    0
+
+//UART Channel High and Low Values
+#define SWITCHA_HIGH 2000
+#define SWITCHA_LOW 1000
+#define SWITCHD_HIGH 2000
+#define SWITCHD_LOW 1000
+#define SWITCHC_ONE 1000
+#define SWITCHC_TWO 1500
+#define SWITCHC_THREE 2000
+
+//Servo High-Low Values
+#define LCLAW_LOW 0.5
+#define LCLAW_HIGH 2.5
+#define RCLAW_LOW 0.5
+#define RCLAW_HIGH 2.5
+#define GATE_LOW 0.5
+#define GATE_HIGH 2.5
 
     
 // ---------------------------    
@@ -76,6 +98,9 @@ extern "C" {
 
 #define  UART2_TX_PIN_IO  _TRISC4          //RC4
 #define  UART2_Tx_PIN     _LATC4           //RC4
+
+#define DC_MOTOR_PIN_IO _TRISC8 //RC8
+#define DC_MOTOR_PIN _LATC8 //Setting Pin to a HIGH/LOW
     
     
 #define LED_ON  DIGITAL_LOW

@@ -13,6 +13,7 @@
         <itemPath>CCP1.h</itemPath>
         <itemPath>CCP2.h</itemPath>
         <itemPath>CCP3.h</itemPath>
+        <itemPath>HR_PWM.h</itemPath>
         <itemPath>IBUS.h</itemPath>
         <itemPath>UART2.h</itemPath>
         <itemPath>Flysky.h</itemPath>
@@ -52,6 +53,7 @@
         <itemPath>CCP1.c</itemPath>
         <itemPath>CCP2.c</itemPath>
         <itemPath>CCP3.c</itemPath>
+        <itemPath>HR_PWM.c</itemPath>
         <itemPath>IBUS.c</itemPath>
         <itemPath>UART2.c</itemPath>
         <itemPath>UART1.c</itemPath>

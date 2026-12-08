@@ -9,6 +9,8 @@
  * Author		Date      	Comments on this revision
  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
  * Y. Losier            23/09/14        First release of source file
+ * S. Poojary           18/11/24        RC8 set as output for the impeller;
+ *                                      removed unused LED.h include
  *
  * ADDITIONAL NOTES:
  *
@@ -30,7 +32,6 @@
 #include <stdbool.h>         /* For true/false definition                     */
 
 #include "ConfigDevice.h"
-#include "LED.h"
 
 
 //---------------------------------------------------------------
@@ -134,7 +135,7 @@ void ConfigureOscillator(void)
 /* I/O and Peripheral Initialization */
 void InitDevice(void)
 {
-    
+    DC_MOTOR_PIN_IO = DIGITAL_LOW;
 }
 
 
