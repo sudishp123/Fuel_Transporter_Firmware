@@ -5,9 +5,9 @@ Firmware for a remote-controlled **fuel transporter robot**, built for *The Harv
 The designed transporter's job was to pick up an empty fuel container with a claw on a servo arm, fill it with fuel cells drawn in by a vacuum intake, and deliver it back to base. This repository contains the robot's firmware: it reads a FlySky RC transmitter and turns the right joystick into speed and direction for the two drive motors, while the switches and knobs run the servo arm, the claw, the vacuum intake and its gate.
 
 <p align="center">
-  <img src="media/demo.gif" width="280" alt="The robot vacuums a fuel cell into its container, then the claw and servo arm set the container on the platform">
+  <img src="media/demo.gif" width="300" alt="The robot vacuums a fuel cell into its container, then the claw and servo arm set the container on the platform">
 </p>
-<p align="center"><sub>Lab test run, December 2024, at 3× speed. <a href="media/demo.mp4">Higher-quality MP4</a></sub></p>
+<p align="center"><sub>Lab test run, December 2024: the vacuum picks up a fuel cell (shown at real speed), drops it into the container, and the claw and arm set the container on the platform. The rest is sped up. <a href="media/demo.mp4">Higher-quality MP4</a></sub></p>
 
 ## How it works
 
