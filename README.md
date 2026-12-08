@@ -18,7 +18,6 @@ FlySky transmitter ──RF──▶ receiver ──iBUS (UART2)──▶ dsPIC3
    - A moving motor's duty cycle runs from 50 % to 100 %, and a small dead zone around the centre stops both motors.
 4. **Drive.** CCP2 and CCP3 generate the right and left motor PWM. GPIO pins RC2/RC3 (right) and RC12/RC13 (left) set each H-bridge's direction.
 
-<div align="center">
 | Stick direction | Right motor | Left motor | Robot motion |
 |---|---|---|---|
 | Up (90°) | Forward | Forward | Drives forward |
@@ -26,19 +25,17 @@ FlySky transmitter ──RF──▶ receiver ──iBUS (UART2)──▶ dsPIC3
 | Right (0°) | Backward | Forward | Spins clockwise |
 | Left (180°) | Forward | Backward | Spins counter-clockwise |
 | In between | Scaled | Full | Arcing turn |
-</div>
+
 
 ## Hardware
 
-<div align="center">
 | Part | Role |
 |---|---|
 | Microchip **dsPIC33CK64MC105** | Main controller |
 | FlySky transmitter + iBUS receiver | Operator input |
 | Two H-bridge motor drivers | Left and right drive motors |
-</div>
 
-<div align="center">
+
 | Pin | Function |
 |---|---|
 | RC6 (CCP3) | Left motor PWM |
@@ -47,7 +44,7 @@ FlySky transmitter ──RF──▶ receiver ──iBUS (UART2)──▶ dsPIC3
 | RC2 / RC3 | Right motor direction |
 | UART2 RX | iBUS from receiver |
 | UART1 | `printf` debug output (stick magnitude and angle) |
-<div align="center">
+
 
 ## Repository layout
 
