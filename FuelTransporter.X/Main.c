@@ -70,6 +70,8 @@ int16_t main(void)
     InitUART2Pins();
     InitUART2Module();
 
+    InitMotorControl();
+
     InitCCP2Pin();
     InitCCP2AsPWM();
     StartCCP2();

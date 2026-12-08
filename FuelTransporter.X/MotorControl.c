@@ -62,6 +62,15 @@ static void SetLeftMotor(float power, bool forward)
     _LATC13 = !forward;
 }
 
+void InitMotorControl(void)
+{
+    /* H-bridge direction pins: RC2/RC3 (right), RC12/RC13 (left) */
+    _TRISC2  = 0;
+    _TRISC3  = 0;
+    _TRISC12 = 0;
+    _TRISC13 = 0;
+}
+
 static void SetMotor(bool right, float power, bool forward)
 {
     if (right)

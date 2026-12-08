@@ -9,8 +9,6 @@
  * Author		Date      	Comments on this revision
  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
  * Y. Losier            30/09/14        First release of source file
- * S. Poojary           18/11/24        RC2/RC3 set as outputs for the
- *                                      right motor H-bridge direction
  *
  * ADDITIONAL NOTES:
  *
@@ -219,8 +217,6 @@ void __attribute__((interrupt, no_auto_psv)) _CCT2Interrupt(void)
 void InitCCP2Pin(void)
 {
     _TRISC7  = 0;  // output digital I/O (to be used for CCP2)
-    _TRISC2= 0;
-    _TRISC3= 0;
     
 
     //*************************************************************

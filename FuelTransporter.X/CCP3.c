@@ -9,9 +9,7 @@
  * Author		Date      	Comments on this revision
  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
  * Y. Losier            30/09/14        First release of source file
- * S. Poojary           18/11/24        Output remapped RC12 -> RC6;
- *                                      RC12/RC13 set as outputs for the
- *                                      left motor H-bridge direction
+ * S. Poojary           18/11/24        Output remapped RC12 -> RC6
  *
  * ADDITIONAL NOTES:
  *
@@ -220,8 +218,6 @@ void __attribute__((interrupt, no_auto_psv)) _CCT3Interrupt(void)
 void InitCCP3Pin(void)
 {
     _TRISC6 = 0;  // output digital I/O (to be used for CCP3)
-    _TRISC12= 0;
-    _TRISC13= 0;
 
     //*************************************************************
     // Unlock Registers:

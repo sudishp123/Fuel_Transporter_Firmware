@@ -60,7 +60,7 @@ FuelTransporter.X/             MPLAB X project
 ├── MotorControl.c/.h          Differential-drive mixing and motor output
 ├── IBUS.c/.h, Flysky.h        iBUS decoding and transmitter channel map
 ├── UART1.c/.h, UART2.c/.h     Serial ports
-├── CCP1-4.c/.h, Timer1.c/.h   Timers and PWM
+├── CCP1-3.c/.h, Timer1.c/.h   Timers and PWM
 ├── ADC1.c/.h                  ADC driver
 ├── ConfigDevice.c/.h          Oscillator, I/O and configuration bits
 ├── Makefile

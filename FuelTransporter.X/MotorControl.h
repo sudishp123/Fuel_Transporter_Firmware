@@ -16,6 +16,9 @@
 extern "C" {
 #endif
 
+/* Sets the H-bridge direction pins as outputs. Call once at start-up. */
+void InitMotorControl(void);
+
 /* Reads the joystick and updates both drive motors. Call continuously. */
 void MotorControl(void);
 
