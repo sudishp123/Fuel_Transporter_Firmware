@@ -58,17 +58,17 @@ FlySky transmitter ──RF──▶ receiver ──iBUS (UART2)──▶ dsPIC3
 ## Repository layout
 
 ```
-FuelTransporter.X/          MPLAB X project
-├── Main.c                  Start-up and main loop
-├── MotorMath.c/.h          Joystick to polar (magnitude, angle)
-├── MotorControl.c/.h       Differential-drive mixing and motor output
-├── IBUS.c/.h, Flysky.h     iBUS decoding and transmitter channel map
-├── UART1.c/.h, UART2.c/.h  Serial ports
-├── CCP1-4.c/.h, Timer1.c/.h  Timers and PWM
-├── ADC1.c/.h               ADC driver
-├── ConfigDevice.c/.h       Oscillator, I/O and configuration bits
+FuelTransporter.X/             MPLAB X project
+├── Main.c                     Start-up and main loop
+├── MotorMath.c/.h             Joystick to polar (magnitude, angle)
+├── MotorControl.c/.h          Differential-drive mixing and motor output
+├── IBUS.c/.h, Flysky.h        iBUS decoding and transmitter channel map
+├── UART1.c/.h, UART2.c/.h     Serial ports
+├── CCP1-4.c/.h, Timer1.c/.h   Timers and PWM
+├── ADC1.c/.h                  ADC driver
+├── ConfigDevice.c/.h          Oscillator, I/O and configuration bits
 ├── Makefile
-└── nbproject/              MPLAB X project configuration
+└── nbproject/                 MPLAB X project configuration
 ```
 
 ## Building
