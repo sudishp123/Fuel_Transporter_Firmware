@@ -7,7 +7,7 @@ The designed transporter's job was to pick up an empty fuel container with a cla
 ## How it works
 
 ```
-FlySky transmitter ──RF──▶ receiver ──iBUS (UART2)──▶ dsPIC33CK ──PWM + direction──▶ H-bridges ──▶ left / right motors
+FlySky transmitter ──RF ──▶ receiver ──iBUS (UART2)──▶ dsPIC33CK ──PWM + direction──▶ H-bridges ──▶ left / right motors
 ```
 
 1. **Receive.** The receiver streams iBUS frames over UART2. Every CCP1 timer period the firmware decodes the latest channel values (1000–2000 µs, centred at 1500).
