@@ -100,5 +100,4 @@ media/                         Demo GIF and MP4
 
 ## Credits
 
-- **Sudhish Poojary**: firmware (`MotorMath`, `MotorControl`, `Main`, mechanism control) and peripheral pin configuration
 - The peripheral drivers (UART, timers, CCP/PWM, high-resolution PWM, ADC, iBUS and device configuration) come from the ME 4683 course library. Their original authors are credited in each file's header.
